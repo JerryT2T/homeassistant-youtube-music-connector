@@ -781,5 +781,5 @@ window.customCards.push({
   type: "ytmc-player",
   name: "YouTube Music Player",
   description: "Now-playing card with album art, transport controls, volume, progress/seek, and multi-device group playback.",
-  documentationURL: "https://github.com/Jerry0022/homeassistant-youtube-music-connector/blob/main/docs/components.md",
+  documentationURL: "https://github.com/JerryT2T/homeassistant-youtube-music-connector/blob/main/docs/components.md",
 });

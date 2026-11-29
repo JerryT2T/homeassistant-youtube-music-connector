@@ -683,5 +683,5 @@ window.customCards.push({
   type: "ytmc-search-play",
   name: "YouTube Music Search & Play",
   description: "Search YouTube Music and play results on selected devices with multi-device group playback.",
-  documentationURL: "https://github.com/Jerry0022/homeassistant-youtube-music-connector/blob/main/docs/components.md",
+  documentationURL: "https://github.com/JerryT2T/homeassistant-youtube-music-connector/blob/main/docs/components.md",
 });
